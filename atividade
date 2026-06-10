@@ -1,0 +1,9 @@
+Desenvolva um site sobre a fauna e/ou flora de Mato Grosso do Sul.
+
+O site deve contar com 3        páginas: uma página inicial, uma página com um conteúdo específico 
+(ex.: fotos e descrições de espécies de MS) e uma página com um formulário para contato
+(com ao menos 3 entradas - nome, e-mail e mensagem, além do botão de enviar).
+
+Deve existir navegação entre as páginas do site.
+
+As páginas devem conter ao menos uma seção para o cabeçalho, links de navegação, conteúdo e rodapé.
